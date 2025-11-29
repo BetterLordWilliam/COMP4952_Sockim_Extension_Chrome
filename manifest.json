@@ -1,5 +1,5 @@
 {
-    "manifest_version": 2,
+    "manifest_version": 3,
     "name": "sockim",
     "version": "1.0",
 
@@ -9,21 +9,20 @@
         "48": "icons/message.png"
     },
 
-    "permissions": ["activeTab"],
+    "permissions": ["sidePanel"],
 
-    "browser_action": {
-        "default_icon": "icons/message.png",
-        "default_title": "Open Sockim"
-    },
-
-    "sidebar_action": {
+    "action": {
         "default_icon": "icons/message.png",
         "default_title": "sockim",
         "default_panel": "popup/sockim.html",
         "open_at_install": false
     },
 
+    "side_panel": {
+        "default_path": "popup/sockim.html"
+    },
+
     "background": {
-        "scripts": ["background.js"]
+        "service_worker": "background.js"
     }
 }
