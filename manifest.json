@@ -2,26 +2,21 @@
     "manifest_version": 3,
     "name": "sockim",
     "version": "1.0",
-
     "description": "chat application in the browser (based).",
-
     "icons": {
         "48": "icons/message.png"
     },
-
-    "permissions": ["sidePanel"],
-
+    "permissions": [
+        "sidePanel",
+        "declarativeNetRequest"
+    ],
     "action": {
         "default_icon": "icons/message.png",
-        "default_title": "sockim",
-        "default_panel": "popup/sockim.html",
-        "open_at_install": false
+        "default_title": "sockim"
     },
-
     "side_panel": {
         "default_path": "popup/sockim.html"
     },
-
     "background": {
         "service_worker": "background.js"
     }
